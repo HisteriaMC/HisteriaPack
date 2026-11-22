@@ -671,6 +671,9 @@
     },
     "pumpkin_soup": {
       "textures": "textures/items/event/pumpkin_soup"
+    },
+    "hephaestus_hammer": {
+      "textures": "textures/items/tools/hephaestus_hammer"
     }
   }
 }
