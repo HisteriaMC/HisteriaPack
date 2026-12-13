@@ -10,7 +10,6 @@ tile.histeria:reinforced_obsidian.name=Reinforced Obsidian
 tile.histeria:poisonous_obsidian.name=Poison Obsidian
 tile.histeria:random_ore.name=Random Ore
 tile.histeria:histerite_ore.name=Histerite Ore
-tile.histeria:box.name=Loot Box
 tile.histeria:cave_block.name=Cave Block
 tile.histeria:cobble_breaker.name=Cobblestone Breaker
 tile.histeria:histerite_block.name=Histerite Block
