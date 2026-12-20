@@ -74,7 +74,11 @@ jobs:
           PY
 
       - name: Compress PNG files
-        run: find build/pack -type f -name '*.png' -exec optipng -o7 -quiet {} +
+        # MERS textures must stay 4-channel RGBA or Vibrant Visuals rejects the texture set,
+        # so optipng may not reduce their color type, bit depth or palette (-nx).
+        run: |
+          find build/pack -type f -name '*.png' ! -name '*_mers.png' -exec optipng -o7 -quiet {} +
+          find build/pack -type f -name '*_mers.png' -exec optipng -o7 -nx -quiet {} +
 
       - name: Zip texture pack
         run: |
