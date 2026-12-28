@@ -1,0 +1,37 @@
+{
+  "namespace": "chat",
+
+  // Writes /chat in the text box: the player only has to send it to get the menu of the feeds.
+  // A resource pack has no way to send a command by itself
+  "chat_feed_toggle@common_toggles.light_image_toggle": {
+    "size": [ 27, 27 ],
+    "$toggle_name": "chat_feed_toggle",
+    "$toggle_view_binding_name": "chat_feed_toggle_state",
+    "$checked_image": "chat.chat_feed_image",
+    "$unchecked_image": "chat.chat_feed_image",
+    "$toggle_tts_header": "Chat"
+  },
+
+  "chat_feed_image": {
+    "type": "image",
+    "size": [ 14, 14 ],
+    "texture": "textures/ui/icon_multiplayer"
+  },
+
+  "text_edit_box": {
+    "$chat_feed_binding_type": "view"
+  },
+
+  "chat_bottom_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_after",
+        "control_name": "chat_settings@chat.chat_settings_button",
+        "value": [
+          { "chat_feed_toggle@chat.chat_feed_toggle": {} }
+        ]
+      }
+    ]
+  }
+}

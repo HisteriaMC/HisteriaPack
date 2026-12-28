@@ -1,0 +1,23 @@
+{
+  "namespace": "common",
+
+  // Does nothing in the other text boxes: only the one of the chat gives another type than "none"
+  "text_edit_box_label": {
+    "$chat_feed_binding_type|default": "none",
+    "modifications": [
+      {
+        "array_name": "bindings",
+        "operation": "insert_back",
+        "value": [
+          {
+            "binding_type": "$chat_feed_binding_type",
+            "source_control_name": "chat_feed_toggle_state",
+            // '/chat' when pressed, nothing otherwise
+            "source_property_name": "(('%.' + (#toggle_state * 5) + 's') * '/chat')",
+            "target_property_name": "#item_name"
+          }
+        ]
+      }
+    ]
+  }
+}
