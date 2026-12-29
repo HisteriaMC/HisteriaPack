@@ -385,9 +385,6 @@
     "christmas_lucky_block": {
       "textures": "textures/blocks/christmas_lucky_block"
     },
-    "mail_box": {
-      "textures": "textures/blocks/mail_box"
-    },
     "cobblestone_floor_generator": {
       "textures": "textures/blocks/cobblestone_floor_generator"
     },

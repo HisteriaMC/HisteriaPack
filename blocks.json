@@ -44,7 +44,7 @@
   },
   "histeria:nocturite_plant": {
     "sound": "nether_wart",
-    "textures": "nocturite_plant"
+    "textures": "nocturite_plant_stage_3"
   },
   "histeria:event_magma": {
     "sound": "stone",
@@ -439,10 +439,6 @@
     "sound": "stone",
     "textures": "christmas_lucky_block"
   },
-  "histeria:mail_box": {
-    "sound": "stone",
-    "textures": "mail_box"
-  },
   "histeria:blood_box": {
     "sound": "bone_block",
     "textures": "blood_box"
@@ -549,21 +545,9 @@
     "sound": "stone",
     "textures": "cobblestone_wall_generator"
   },
-  "histeria:histerite_obisidian_floor_generator": {
-    "sound": "stone",
-    "textures": "histerite_obisidian_floor_generator"
-  },
   "histeria:histerite_obsidian_wall_generator": {
     "sound": "stone",
     "textures": "histerite_obsidian_wall_generator"
-  },
-  "histeria:obisidian_floor_generator": {
-    "sound": "stone",
-    "textures": "obisidian_floor_generator"
-  },
-  "histeria:obisidian_wall_generator": {
-    "sound": "stone",
-    "textures": "obisidian_wall_generator"
   },
   "histeria:histerite_obsidian_floor_generator": {
     "sound": "stone",
@@ -623,7 +607,7 @@
   },
   "histeria:histerite_plant": {
     "sound": "grass",
-    "textures": "histerite_plant"
+    "textures": "histerite_plant_stage_3"
   },
   "histeria:nocturite_lucky_block": {
     "sound": "metal",

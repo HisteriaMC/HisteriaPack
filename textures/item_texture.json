@@ -107,9 +107,6 @@
     "obsidian_breaker": {
       "textures": "textures/items/utility/obsidian_breaker"
     },
-    "punching_ball_spawn": {
-      "textures": "textures/items/utility/punching_ball_spawn"
-    },
     "lottery_ticket": {
       "textures": "textures/items/utility/lottery_ticket"
     },
@@ -560,9 +557,6 @@
         "textures/items/tools/histerite_bow_pulling_1",
         "textures/items/tools/histerite_bow_pulling_2"
       ]
-    },
-    "cime_star": {
-      "textures": "textures/craft/tools/cime_star"
     },
     "beer_model": {
       "textures": "textures/items/event/beer_model"
