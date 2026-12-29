@@ -28,7 +28,7 @@ git clone --depth 1 https://github.com/Mojang/bedrock-samples ../bedrock-samples
 tools/check.py --vanilla ../bedrock-samples     # also what exists nowhere, needs that clone up to date
 ```
 
-`main` has old errors, about files nothing uses any more: compare with a run before your change rather than aiming for zero.
+Both must end with 0 errors and 0 warnings.
 
 The script sees neither the look nor the position of anything. For that a real client is needed: say what is left to look at in game.
 On Windows the pack goes in `development_resource_packs`, and Settings > Creator > Content Log shows what the client refused. The client
