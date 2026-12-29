@@ -5,8 +5,9 @@ The screens of the game, described in `ui/`. Neither Mojang nor Microsoft docume
 proves it.
 
 **It is going away.** Mojang is moving screens one by one to Ore UI, which a pack cannot change. Once a screen has moved, our file does
-nothing, without an error, and the vanilla file often stays in bedrock-samples. So before working on a screen, have someone check in game
-that a visible change in it still shows. Don't start anything big here without telling the user.
+nothing, without an error, and the vanilla file often stays in bedrock-samples. Our pause and loading screens still showed in
+game on 2026-12-29. Before working on another screen, have someone check in game that a visible change in it shows. Don't start anything big
+here without telling the user.
 
 There is no version either: an update can break a screen. After a Minecraft update, look at ours in game.
 
@@ -19,7 +20,6 @@ There is no version either: an update can break a screen. After a Minecraft upda
 | `ui/progress_screen.json` | Loading | Also a copy of an old vanilla file, a third of it unchanged |
 
 `textures/ui/*.json` are not screens: they give the borders of the image of the same name (`nineslice_size`, `base_size`).
-`textures/ui/scoreboards.json` is a forgotten copy, not read as a screen.
 
 The forms (`ui/server_form.json`), the chests of InvMenu (`ui/chest_screen.json`) and the HUD (`ui/hud_screen.json`) are the vanilla ones.
 Never touch `ui/data_driven_container_screen.json`: Mojang asks for it and gives no guarantee on it.

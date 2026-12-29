@@ -358,7 +358,7 @@ item.histeria:fireball=Fireball
 [Spawn Eggs]
 item.histeria:sterox_spawn_egg=Sterox Spawn Egg
 item.histeria:noctus_spawn_egg=Noctus Spawn Egg
-item.Histeria:lycos_spawn_egg=Lycos Spawn Egg
+item.histeria:lycos_spawn_egg=Lycos Spawn Egg
 item.histeria:hylide_spawn_egg=Hylide Spawn Egg
 item.histeria:bellum_spawn_egg=Bellum Spawn Egg
 
@@ -382,9 +382,9 @@ trial.tour.marketplace=shop.histeria.fr
 menu.serverStore=shop.histeria.fr
 
 [Menus]
-menu.returnToMenu=Left
-pauseScreen.quit=Left
-deathScreen.quit.secondaryClient.confirmLeaveTitleWarning=§lLeft
+menu.returnToMenu=Leave
+pauseScreen.quit=Leave
+deathScreen.quit.secondaryClient.confirmLeaveTitleWarning=§lLeave
 deathScreen.message=§l§cYou are dead!
 deathScreen.quit=§l§cRage quit
 deathScreen.quit.confirm=§l§cAre you sure of ragequiting?

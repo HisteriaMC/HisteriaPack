@@ -88,8 +88,7 @@ fit the body of the skin. If armor sits badly on some skins, compare with `attac
 
 ## Mobs and projectiles
 
-- `entity/<name>.json` with `minecraft:client_entity`. The folder decides what the file is for: new ones never go in `attachables/`,
-  where some old projectiles are, two of them (`lumen_ball`, `cleanse_potion`) defined in both folders with a different material.
+- `entity/<name>.json` with `minecraft:client_entity`. Never in `attachables/`, even for a thrown item.
 - With more than two animations use a controller like `lycos.animation_controllers.json`: one state at a time, and `blend_transition`
   smooths the change. With separate conditions in `animate`, animations add up.
 - Useful queries: `query.modified_move_speed`, `variable.attack_time` (above 0 during a hit), `query.life_time`,
