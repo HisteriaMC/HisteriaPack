@@ -42,6 +42,8 @@ jobs:
             --exclude='/.git/' \
             --exclude='/.github/' \
             --exclude='/tools/' \
+            --exclude='/docs/' \
+            --exclude='/CLAUDE.md' \
             --exclude='/build/' \
             --exclude='/dist/' \
             --exclude='/.gitignore' \
